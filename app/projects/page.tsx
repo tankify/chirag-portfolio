@@ -81,6 +81,29 @@ export default function ProjectsPage() {
             <Link href="/projects/edge-ai-meter">Technical deep dive ↗</Link>
           </div>
         </article>
+
+        <div className="small-ai-projects-heading">
+          <span className="section-label">SMALL AI PROJECTS</span>
+          <p>Focused tools for learning, testing, and making AI systems easier to understand.</p>
+        </div>
+
+        <article className="small-ai-project-card">
+          <div className="small-ai-project-visual" aria-hidden="true">
+            <span>13225</span><span>11</span><span>357</span><span>2201</span><span>99</span><span>8432</span>
+          </div>
+          <div>
+            <span className="ai-project-feature-index">01 / TOKENIZATION</span>
+            <h3>Token Explorer</h3>
+            <p>
+              Tokenize your own text, compare common OpenAI model encodings,
+              and inspect token IDs with a Python and tiktoken backend.
+            </p>
+            <div className="ai-work-tags" aria-label="Token Explorer technologies">
+              <span>Python</span><span>tiktoken</span><span>Vercel Functions</span>
+            </div>
+            <Link href="/labs/tokenizer">Open Token Explorer ↗</Link>
+          </div>
+        </article>
       </section>
 
       <section className="project-spotlight-heading">
