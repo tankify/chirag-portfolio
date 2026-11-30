@@ -90,6 +90,15 @@ export default function Home() {
             <Link href="/about" className="secondary-button">
               More about me ↗
             </Link>
+
+            <a
+              aria-label="Download Chirag Tank's resume as a PDF"
+              className="secondary-button"
+              download="Chirag-Tank-Resume.pdf"
+              href="/Chirag-Tank-Resume.pdf"
+            >
+              Download résumé ↓
+            </a>
           </div>
         </div>
 
