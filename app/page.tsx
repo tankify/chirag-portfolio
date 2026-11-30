@@ -97,7 +97,7 @@ export default function Home() {
               download="Chirag-Tank-Resume.pdf"
               href="/Chirag-Tank-Resume.pdf"
             >
-              Download résumé ↓
+              Download resume ↓
             </a>
           </div>
         </div>
