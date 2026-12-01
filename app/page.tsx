@@ -96,6 +96,7 @@ export default function Home() {
               className="secondary-button"
               download="Chirag-Tank-Resume.pdf"
               href="/Chirag-Tank-Resume.pdf"
+              title="Download resume PDF"
             >
               Download resume ↓
             </a>
