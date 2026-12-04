@@ -101,7 +101,9 @@ export default function ProjectsPage() {
             <div className="ai-work-tags" aria-label="Token Explorer technologies">
               <span>Python</span><span>tiktoken</span>
             </div>
-            <Link href="/labs/tokenizer">Try Token Explorer ↗</Link>
+            <Link href="/labs/tokenizer" title="Open the interactive Token Explorer">
+              Try Token Explorer ↗
+            </Link>
           </div>
         </article>
       </section>
