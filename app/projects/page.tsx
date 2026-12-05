@@ -99,7 +99,7 @@ export default function ProjectsPage() {
               and inspect token IDs with a Python and tiktoken backend.
             </p>
             <div className="ai-work-tags" aria-label="Token Explorer technologies">
-              <span>Python</span><span>tiktoken</span>
+              <span>Python</span><span>tiktoken</span><span>LLM Tokenization</span><span>Model Encodings</span>
             </div>
             <Link href="/labs/tokenizer" title="Open the interactive Token Explorer">
               Try Token Explorer ↗
