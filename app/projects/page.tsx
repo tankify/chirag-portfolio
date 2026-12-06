@@ -96,7 +96,7 @@ export default function ProjectsPage() {
             <h3>Token Explorer</h3>
             <p>
               Tokenize your own text, compare common OpenAI model encodings,
-              and inspect token IDs with a Python and tiktoken backend.
+              and inspect token IDs with a Python and tiktoken backend. No API key required.
             </p>
             <div className="ai-work-tags" aria-label="Token Explorer technologies">
               <span>Python</span><span>tiktoken</span><span>LLM Tokenization</span><span>Model Encodings</span>
