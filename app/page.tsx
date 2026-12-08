@@ -37,10 +37,10 @@ const projectPreviews = [
     visual: "lifelink",
   },
   {
-    label: "PROJECT 03 · COMING SOON",
-    visual: "placeholder",
-    href: undefined,
-    accessibleName: undefined,
+    label: "SHOP NOW / E-COMMERCE",
+    href: "/projects#shop-now",
+    accessibleName: "View the Shop Now full-stack e-commerce project",
+    visual: "shop-now",
   },
 ];
 
@@ -252,6 +252,14 @@ export default function Home() {
                         />
                       </span>
                     </>
+                  ) : project.visual === "shop-now" ? (
+                    <Image
+                      alt=""
+                      className="project-preview-image"
+                      fill
+                      sizes="(max-width: 650px) 90vw, 30vw"
+                      src="/shop-now-project.svg"
+                    />
                   ) : (
                     <>
                       <span />

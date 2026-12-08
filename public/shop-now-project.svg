@@ -1,0 +1,112 @@
+<svg width="1200" height="820" viewBox="0 0 1200 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10130D"/>
+      <stop offset="0.52" stop-color="#171512"/>
+      <stop offset="1" stop-color="#0F1011"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="84" y1="136" x2="1116" y2="674" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFAF5"/>
+      <stop offset="1" stop-color="#E9E6DD"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C8D7AE"/>
+      <stop offset="1" stop-color="#6B8052"/>
+    </linearGradient>
+    <linearGradient id="headphones" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2F3339"/>
+      <stop offset="1" stop-color="#898D92"/>
+    </linearGradient>
+    <linearGradient id="sneaker" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F1C495"/>
+      <stop offset="1" stop-color="#BF7652"/>
+    </linearGradient>
+    <filter id="shadow" x="24" y="88" width="1152" height="646" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" fill="url(#background)"/>
+  <path d="M0 79H1200M0 741H1200" stroke="#D8FF3E" stroke-opacity="0.24"/>
+  <path d="M85 0V820M1115 0V820" stroke="#D8FF3E" stroke-opacity="0.1"/>
+  <text x="84" y="56" fill="#D8FF3E" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="6">SHOP NOW</text>
+  <text x="1116" y="56" fill="#A6A99D" font-family="Arial, sans-serif" font-size="14" text-anchor="end" letter-spacing="3">COMMERCE SYSTEM</text>
+
+  <g filter="url(#shadow)">
+    <rect x="84" y="136" width="1032" height="538" rx="22" fill="url(#screen)"/>
+    <rect x="84" y="136" width="1032" height="68" rx="22" fill="#252820"/>
+    <path d="M84 182H1116" stroke="#D8FF3E" stroke-opacity="0.4"/>
+    <circle cx="124" cy="170" r="7" fill="#D8FF3E"/>
+    <text x="146" y="176" fill="#F7F7F2" font-family="Arial, sans-serif" font-size="18" font-weight="700">shop now</text>
+    <rect x="348" y="153" width="398" height="34" rx="17" fill="#35392F"/>
+    <circle cx="374" cy="170" r="7" stroke="#B8BCAF" stroke-width="2"/>
+    <path d="M380 176L387 183" stroke="#B8BCAF" stroke-width="2" stroke-linecap="round"/>
+    <text x="401" y="176" fill="#B8BCAF" font-family="Arial, sans-serif" font-size="12">Search products, brands and categories</text>
+    <path d="M1030 159H1082V183H1030V159Z" stroke="#D8FF3E" stroke-width="1.5"/>
+    <path d="M1041 164V158M1071 164V158M1038 165H1075L1070 178H1043L1038 165Z" stroke="#D8FF3E" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <rect x="84" y="204" width="212" height="470" fill="#E3E1D7"/>
+    <text x="116" y="251" fill="#6A6E61" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">BROWSE BY CATEGORY</text>
+    <rect x="108" y="276" width="164" height="42" rx="8" fill="#20241B"/>
+    <text x="128" y="302" fill="#D8FF3E" font-family="Arial, sans-serif" font-size="12" font-weight="700">ALL PRODUCTS</text>
+    <text x="128" y="354" fill="#43483D" font-family="Arial, sans-serif" font-size="13">Fashion</text>
+    <text x="128" y="397" fill="#43483D" font-family="Arial, sans-serif" font-size="13">Electronics</text>
+    <text x="128" y="440" fill="#43483D" font-family="Arial, sans-serif" font-size="13">Books</text>
+    <text x="128" y="483" fill="#43483D" font-family="Arial, sans-serif" font-size="13">Home essentials</text>
+    <path d="M116 545H264" stroke="#C2C5BA"/>
+    <text x="116" y="579" fill="#777B70" font-family="Arial, sans-serif" font-size="10" letter-spacing="1.5">BUY · SELL · MANAGE</text>
+
+    <text x="336" y="254" fill="#22251F" font-family="Arial, sans-serif" font-size="30" font-weight="700">Discover products</text>
+    <text x="336" y="278" fill="#74786E" font-family="Arial, sans-serif" font-size="12">Catalog browsing, cart, orders and inventory.</text>
+
+    <g>
+      <rect x="336" y="306" width="190" height="250" rx="13" fill="#F8F7F1" stroke="#D3D4CC"/>
+      <rect x="350" y="320" width="162" height="146" rx="9" fill="#E4EBD8"/>
+      <path d="M397 348L382 376L395 384L405 365L405 438H461V365L471 384L484 376L469 348L446 340H420L397 348Z" fill="url(#jacket)"/>
+      <path d="M421 340L433 361L446 340" stroke="#F5F4ED" stroke-width="3"/>
+      <text x="350" y="495" fill="#252820" font-family="Arial, sans-serif" font-size="13" font-weight="700">Utility jacket</text>
+      <text x="350" y="520" fill="#697064" font-family="Arial, sans-serif" font-size="12">FASHION</text>
+      <text x="489" y="520" fill="#252820" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">₹ 2,499</text>
+    </g>
+
+    <g>
+      <rect x="546" y="306" width="190" height="250" rx="13" fill="#F8F7F1" stroke="#D3D4CC"/>
+      <rect x="560" y="320" width="162" height="146" rx="9" fill="#E1E3E5"/>
+      <path d="M610 424C610 381 621 355 641 355C661 355 672 381 672 424" stroke="url(#headphones)" stroke-width="15" stroke-linecap="round"/>
+      <rect x="595" y="405" width="29" height="43" rx="14" fill="#34383D"/>
+      <rect x="658" y="405" width="29" height="43" rx="14" fill="#34383D"/>
+      <text x="560" y="495" fill="#252820" font-family="Arial, sans-serif" font-size="13" font-weight="700">Wireless audio</text>
+      <text x="560" y="520" fill="#697064" font-family="Arial, sans-serif" font-size="12">ELECTRONICS</text>
+      <text x="699" y="520" fill="#252820" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">₹ 1,999</text>
+    </g>
+
+    <g>
+      <rect x="756" y="306" width="190" height="250" rx="13" fill="#F8F7F1" stroke="#D3D4CC"/>
+      <rect x="770" y="320" width="162" height="146" rx="9" fill="#F5E2D1"/>
+      <path d="M798 409C830 376 849 374 885 400L898 416C867 415 830 423 800 424L788 420L798 409Z" fill="url(#sneaker)"/>
+      <path d="M812 403L857 407M823 394L862 400M834 386L869 393" stroke="#FFF8F0" stroke-width="3" stroke-linecap="round"/>
+      <text x="770" y="495" fill="#252820" font-family="Arial, sans-serif" font-size="13" font-weight="700">Daily runner</text>
+      <text x="770" y="520" fill="#697064" font-family="Arial, sans-serif" font-size="12">FOOTWEAR</text>
+      <text x="909" y="520" fill="#252820" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">₹ 3,199</text>
+    </g>
+
+    <rect x="966" y="230" width="126" height="326" rx="12" fill="#252820"/>
+    <text x="986" y="263" fill="#D8FF3E" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">CART / 03</text>
+    <path d="M986 286H1072" stroke="#555A4C"/>
+    <text x="986" y="318" fill="#F1F2ED" font-family="Arial, sans-serif" font-size="12">Utility jacket</text>
+    <text x="986" y="339" fill="#AEB2A6" font-family="Arial, sans-serif" font-size="11">1 × ₹ 2,499</text>
+    <text x="986" y="382" fill="#F1F2ED" font-family="Arial, sans-serif" font-size="12">Wireless audio</text>
+    <text x="986" y="403" fill="#AEB2A6" font-family="Arial, sans-serif" font-size="11">1 × ₹ 1,999</text>
+    <path d="M986 435H1072" stroke="#555A4C"/>
+    <text x="986" y="467" fill="#F1F2ED" font-family="Arial, sans-serif" font-size="12" font-weight="700">TOTAL</text>
+    <text x="1072" y="467" fill="#D8FF3E" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">₹ 7,697</text>
+    <rect x="986" y="488" width="86" height="36" rx="6" fill="#D8FF3E"/>
+    <text x="1029" y="511" fill="#20241B" font-family="Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">PLACE ORDER</text>
+  </g>
+
+  <rect x="84" y="734" width="1032" height="1" fill="#D8FF3E" fill-opacity="0.25"/>
+  <text x="84" y="781" fill="#A6A99D" font-family="Arial, sans-serif" font-size="14" letter-spacing="2">CUSTOMER</text>
+  <text x="238" y="781" fill="#D8FF3E" font-family="Arial, sans-serif" font-size="14" letter-spacing="2">SELLER</text>
+  <text x="362" y="781" fill="#A6A99D" font-family="Arial, sans-serif" font-size="14" letter-spacing="2">ADMIN</text>
+  <text x="1116" y="781" fill="#D8FF3E" font-family="Arial, sans-serif" font-size="14" text-anchor="end" letter-spacing="2">REACT · SPRING BOOT · MYSQL</text>
+</svg>

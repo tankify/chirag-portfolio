@@ -1427,6 +1427,10 @@ a:focus-visible {
   object-position: center 44%;
 }
 
+.project-art--shop-now .project-preview-image {
+  object-position: center;
+}
+
 .project-preview-logo {
   position: absolute;
   z-index: 2;
@@ -2409,6 +2413,26 @@ a:focus-visible {
   letter-spacing: 0.12em;
 }
 
+.project-artwork--shop-now {
+  padding: 0;
+  background: #101112;
+}
+
+.project-artwork--shop-now::before,
+.project-artwork--shop-now::after {
+  display: none;
+}
+
+.shop-now-photo-frame {
+  position: absolute;
+  inset: 0;
+}
+
+.shop-now-project-photo {
+  object-fit: cover;
+  object-position: center;
+}
+
 .project-artwork--signal {
   background:
     radial-gradient(ellipse at 45% 56%, rgba(216, 255, 62, 0.1), transparent 48%),
@@ -2502,13 +2526,29 @@ a:focus-visible {
   padding: clamp(26px, 3vw, 38px);
 }
 
+.project-slide--shop-now .project-slide-content {
+  padding: clamp(26px, 3vw, 38px);
+}
+
 .project-slide--lifelink .project-slide-content h2 {
   margin-top: 16px;
   font-size: clamp(36px, 4vw, 52px);
   line-height: 1;
 }
 
+.project-slide--shop-now .project-slide-content h2 {
+  margin-top: 16px;
+  font-size: clamp(36px, 4vw, 52px);
+  line-height: 1;
+}
+
 .project-slide--lifelink .project-slide-summary {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.project-slide--shop-now .project-slide-summary {
   margin-top: 12px;
   font-size: 13px;
   line-height: 1.55;
@@ -2541,7 +2581,16 @@ a:focus-visible {
   content: "";
 }
 
+.project-slide--shop-now .project-highlights li::before {
+  background: var(--accent);
+}
+
 .project-slide--lifelink .project-tech-list {
+  gap: 6px;
+  margin-top: 15px;
+}
+
+.project-slide--shop-now .project-tech-list {
   gap: 6px;
   margin-top: 15px;
 }
@@ -2557,6 +2606,11 @@ a:focus-visible {
 }
 
 .project-slide--lifelink .project-resource-links {
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.project-slide--shop-now .project-resource-links {
   margin-top: auto;
   padding-top: 18px;
 }

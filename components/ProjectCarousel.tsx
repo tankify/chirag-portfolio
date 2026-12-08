@@ -53,14 +53,24 @@ const projects = [
     ],
   },
   {
-    id: "project-three",
-    eyebrow: "03 / PROJECT",
-    title: "More work, coming soon.",
+    id: "shop-now",
+    eyebrow: "03 / FULL-STACK E-COMMERCE",
+    title: "Shop Now",
     summary:
-      "This placeholder will become a full project story when the next demo is ready to share.",
-    technologies: ["COMING SOON"],
-    visual: "signal",
-    links: [],
+      "A full-stack commerce application with a React storefront and Spring Boot/MySQL backend.",
+    highlights: [
+      "Catalog browsing across brands and categories",
+      "Cart, order creation, and order-history workflows",
+      "Customer, seller, and admin-facing features",
+    ],
+    technologies: ["React", "Java", "Spring Boot", "MySQL", "REST APIs"],
+    visual: "shop-now",
+    links: [
+      {
+        label: "View source code ↗",
+        href: "https://github.com/tankify/shop-now",
+      },
+    ],
   },
 ];
 
@@ -285,7 +295,7 @@ export default function ProjectCarousel() {
               aria-hidden={index !== activeIndex}
               aria-label={`${index + 1} of ${projects.length}: ${project.title}`}
               aria-roledescription="slide"
-              className={`project-slide project-slide--${position}${project.id === "edge-ai-meter" ? " project-slide--edge-ai" : project.id === "lifelink" ? " project-slide--lifelink" : ""}`}
+              className={`project-slide project-slide--${position}${project.id === "edge-ai-meter" ? " project-slide--edge-ai" : project.id === "lifelink" ? " project-slide--lifelink" : project.id === "shop-now" ? " project-slide--shop-now" : ""}`}
               inert={index !== activeIndex}
               id={project.id}
               key={project.id}
@@ -343,6 +353,18 @@ export default function ProjectCarousel() {
                       </div>
                       <div className="lifelink-artwork-footer">
                         PEOPLE HELPING PEOPLE · DJANGO DEMO
+                      </div>
+                    </>
+                  ) : project.visual === "shop-now" ? (
+                    <>
+                      <div className="shop-now-photo-frame">
+                        <Image
+                          alt=""
+                          className="shop-now-project-photo"
+                          fill
+                          sizes="(max-width: 760px) 90vw, 45vw"
+                          src="/shop-now-project.svg"
+                        />
                       </div>
                     </>
                   ) : (
